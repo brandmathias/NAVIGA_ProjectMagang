@@ -2,7 +2,7 @@
   <img src="public/logo.ico" alt="NAVIGA Logo" width="120"/>
 </p>
 
-<h1 align="center">🧭 NAVIGA (Navigasi Gadai)</h1>
+<h1 align="center">NAVIGA (Navigasi Gadai)</h1>
 
 <p align="center">
   <strong>AI-Assisted Notification & Workflow Prototype for Pegadaian UPC</strong>
